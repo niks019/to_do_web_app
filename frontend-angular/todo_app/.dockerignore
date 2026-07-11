@@ -1,0 +1,18 @@
+# Node dependencies
+node_modules/
+
+# Angular build output
+dist/
+
+# Angular cache
+.angular/
+
+# VS Code
+.vscode/
+
+# Git
+.git
+.gitignore
+
+# Logs
+npm-debug.log
