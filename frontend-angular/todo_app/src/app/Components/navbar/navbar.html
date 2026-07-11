@@ -1,0 +1,40 @@
+<nav class="navbar navbar-expand-lg" style="background-color: #e3f2fd;" data-bs-theme="light">
+    <div class="container-fluid">
+        <a routerLink="todoslist" class="navbar-brand"><img src="logo.png"> Todo</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent"
+            aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarSupportedContent">
+            <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                <li class="nav-item">
+                    <a routerLink="about" class="nav-link active" aria-current="page">About</a>
+                </li>
+                <li class="nav-item">
+                    <a routerLink="contact" class="nav-link active" aria-current="page">Contact</a>
+                </li>
+                <!-- <li class="nav-item">
+                    <a routerLink="login" class="nav-link active" aria-current="page">Login</a>
+                </li>
+                <li class="nav-item">
+                    <a routerLink="login" class="nav-link active" aria-current="page">Logout</a>
+                </li> -->
+            </ul>
+            <ul class="navbar-nav justify-content-end">
+                @if(this.hardcodedAuthService.isUserLoggedIn()){
+                <li class="nav-item">
+                    <a routerLink="logout" class="nav-link active" aria-current="page">Logout</a>
+                </li>
+                }
+                @else{
+                <li class="nav-item">
+                    <a routerLink="login" class="nav-link active" aria-current="page">Login</a>
+                </li>
+                }
+                <!-- <li class="nav-item">
+                    <a routerLink="login" class="nav-link active" aria-current="page">Logout</a>
+                </li> -->
+            </ul>
+        </div>
+    </div>
+</nav>
